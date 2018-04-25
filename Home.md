@@ -7,5 +7,6 @@ Subtopics
 - [geocode](https://github.com/jhconning/GeoPanLearn/wiki/Geocoding)
 
 
+[Page with links to R and python resources](https://github.com/jhconning/GeoPanLearn/wiki/python-and-R-Geospatial-Resources)
 
  
